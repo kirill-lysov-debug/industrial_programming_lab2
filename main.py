@@ -1,7 +1,1 @@
-def main():`n    print("Hello, Git Flow!")`n`nif __name__ == "__main__":`n    main()
-
-def add(a, b):
-    return a + b
-
-def subtract(a, b):
-    return a - b
+def main():`n    print("Hello, Git Flow!")`n`ndef add(a, b):`n    """Возвращает сумму двух чисел."""`n    return a + b`n`ndef subtract(a, b):`n    """Возвращает разность двух чисел."""`n    return a - b`n`nif __name__ == "__main__":`n    main()
