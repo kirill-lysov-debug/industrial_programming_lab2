@@ -1,1 +1,16 @@
-def main():`n    print("Hello from Developer A!")`n`ndef add(a, b):`n    """Возвращает сумму двух чисел."""`n    return a + b`n`ndef subtract(a, b):`n    """Возвращает разность двух чисел."""`n    return a - b`n`nif __name__ == "__main__":`n    main()
+def main():
+    print("Hello from Developer A and Developer B!")
+
+
+def add(a, b):
+    """Р’РѕР·РІСЂР°С‰Р°РµС‚ СЃСѓРјРјСѓ РґРІСѓС… С‡РёСЃРµР»."""
+    return a + b
+
+
+def subtract(a, b):
+    """Р’РѕР·РІСЂР°С‰Р°РµС‚ СЂР°Р·РЅРѕСЃС‚СЊ РґРІСѓС… С‡РёСЃРµР»."""
+    return a - b
+
+
+if __name__ == "__main__":
+    main()
