@@ -2,3 +2,6 @@ def main():`n    print("Hello, Git Flow!")`n`nif __name__ == "__main__":`n    ma
 
 def add(a, b):
     return a + b
+
+def subtract(a, b):
+    return a - b
